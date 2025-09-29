@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&family=Nosifer&display=swap');
+
+*{
+    text-decoration: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(./pubg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1024px;
+    font-family: "Nosifer", sans-serif;
+    
+}
+header{
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+}
+ul{
+    display: flex;
+    gap: 30px;
+}
+ul li a{
+    font-weight: 800;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #FAFF00;
+}
+ul li a:hover{color: #B60505;
+transition: 0.3;
+}
+button{
+  font-family: Irish Grover;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #F5C22CF5,#64AA58,#FAFF00,#D92E23;
+}
+
